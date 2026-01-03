@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lucky Emmanuel Ewere — Freelance Web Designer</title>
+  <meta name="description" content="Lucky Emmanuel Ewere — Freelance Web Designer. Portfolio, services, and contact." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Lucky Emmanuel</a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav">
+        ☰
+      </button>
+
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>
+            Hi — I’m <span class="accent">Lucky Emmanuel</span>
+          </h1>
+          <p class="lead">
+            Frontend Developer — I craft clean, modern websites that help businesses grow online.
+          </p>
+          <div class="hero-cta">
+            <a class="btn" href="#portfolio">
+              View Work
+            </a>
+            <a class="btn btn-outline" href="#contact">
+              Hire me
+            </a>
+          </div>
+          <ul class="hero-meta">
+            <li>
+              <strong>Location:</strong>
+               Alihame, Agbor, Delta state, Nigeria.
+            </li>
+            <li>
+              <strong>Contact:</strong> 
+              <a href="mailto:luckyogala652@gmail.com">luckyogala652@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <!-- replace with your photo or illustration -->
+          <img src="assets/profile pic.jpg" alt="Lucky Emmanuel" class="portrait" />
+          <div class="card-bio">
+            <p>
+              <strong>Specialties:</strong> UI/UX, HTML/CSS, JavaScript, React, WordPress
+            </p>
+            <a class="btn-small" href="assets/CV.pdf" download>Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About me</h2>
+        <p>
+          I design and build websites with attention to detail and performance. I focus on accessibility, responsiveness, and clear user journeys.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skill">
+            <h3>Frontend</h3>
+            <p>HTML, CSS, JavaScript, React, Tailwind</p>
+          </div>
+          <div class="skill">
+            <h3>Design</h3>
+            <p>Figma, Prototyping, UI Patterns</p>
+          </div>
+          <div class="skill">
+            <h3>CMS</h3>
+            <p>WordPress, Netlify, Vercel, Static sites</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Website Design</h3>
+            <p>Custom designs focused on conversions, brand-consistent visuals and accessible code.</p>
+          </article>
+          <article class="service-card">
+            <h3>Development</h3>
+            <p>Responsive, fast, and maintainable code — static sites, React apps, and WordPress themes.</p>
+          </article>
+         <!--
+          <article class="service-card">
+            <h3>Maintenance & SEO</h3>
+            <p>Ongoing updates, content changes, performance improvements, and basic SEO setup.</p>
+          </article>
+          --> 
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h2>Selected Work</h2>
+        <p class="muted">Click any project to view details.</p>
+
+        <div class="portfolio-grid">
+          <!-- repeat these cards and replace images / text -->
+          <article 
+          class="project-card" data-title="Project One" data-desc="A products and services site built with React" 
+          data-img="assets/orlasplace.png">
+          <a href="https://orlas-place-website-5.vercel.app" target="_blank" rel="noopener">
+            <img src="assets/orlasplace.png" alt="Project One" />
+            <div class="project-info">
+              <h3>Orlas Place</h3>
+              <p>Products and services</p>
+            </div>
+          </a>  
+          </article>
+
+          <article class="project-card" data-title="Project Two" data-desc="A sneakers site built with React😉" 
+          data-img="assets/sneaker.png">
+          <a href="https://sneakers-one-amber.vercel.app/" target="_blank" rel="noopener">  
+            <img src="assets/sneaker.png" alt="Project Two" />
+            <div class="project-info">
+              <h3>Sneakers</h3>
+              <p>Best place to find premium quality sneakers</p>
+            </div>
+          </a>
+          </article>
+
+          <article class="project-card" data-title="Project Three" data-desc="Landing page for a tailoring business" data-img="assets/project3.jpg">
+          <a href="https://moorstitches.netlify.app/" target="_blank" rel="noopener">
+            <img src="assets/moorstitches.png" alt="Project Three" />
+            <div class="project-info">
+              <h3>Moor Stitches</h3>
+              <p>Crafting Confidence, Stitch by Stitch</p>
+            </div>
+            </a>
+          </article>
+
+          <article class="project-card" data-title="Project Three" data-desc="Website for a MiniMart" data-img="assets/project4.jpg">
+          <a href="https://ecommerce-frontend-blush-theta.vercel.app/" target="_blank" rel="noopener">
+            <img src="assets/Screenshot (220).png" alt="Project Four" />
+            <div class="project-info">
+              <h3>JohnWills MiniMart</h3>
+              <p>Your one‑stop shop for amazing deals</p>
+            </div>
+            </a>
+          </article>
+
+          <!-- add more -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button id="lightbox-close" class="lightbox-close" aria-label="Close">✕</button>
+      <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="" />
+        <div class="lightbox-caption">
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-desc"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="container-contact">
+        <h2>Contact</h2>
+        <p>If you'd like to work together or have a question, send a message.</p>
+
+        <div class="contact-grid">
+          <form class="contact-form" id="contact-form" action="mailto:luckyogala652@gmail.com" method="post" enctype="text/plain" netlify>
+            <label>
+              <span>Your name</span>
+              <input required name="name" type="text" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input required name="email" type="email" />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea id="message" required name="message" rows="6"></textarea>
+            </label>
+            <div class="form-row">
+              <button onsubmit="{sendEmail}" class="btn" type="submit">Send</button>
+            </div>
+             <div class="whatsapp" >
+              <p>Or contact through <a href="https://wa.me/2349119301842?text=Hello%20I'm%20interested%20in%20your%20services" target="_blank">Whatsapp</a></p>
+              </div>
+          </form>
+
+          <aside class="contact-info">
+            <h3>Other ways to reach me</h3>
+            <p>Email: <a href="mailto:luckyogala652@gmail.com">luckyogala652@gmail.com</a></p>
+            <p>Phone: <a href="tel:+2349128821244">+234 91 2882 1244</a></p>
+            <p>Follow: <a href="https://x.com/luckyogala652?t=cMVvw3OxM4lmuvKK5L-30w&s=09" target="_blank" rel="noopener">Twitter</a> · <a href="www.linkedin.com/in/emmanuel-lucky-883954307" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/profile.php?id=61574082253171" target="_blank" rel="noopener">Facebook</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Lucky Emmanuel — Freelance Web Designer</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.emailjs.com/dist/email.min.js">
+    (function(){
+      emailjs.init("IvKMVTp31H2Nuggec")
+    })();
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      const messageInput = document.getElementById('message');
+      messageInput.value = decodeURIComponent('messageInput.value');
+      emailjs.sendForm('service_ddat1w8', 'template_d4nwa7y', this)
+      .then(function(){
+        alert("Message sent successfully!");
+      }, function(error){
+        alert("Failed to send message. Error:" + JSON.stringify(error));
+      });
+    });
+    /*document.querySelector("form").addEventListener("submit", function (e){
+      e.preventDefault();
+      emailjs.sendForm('service_ddat1w8', 'template_d4nwa7y', this)
+      .then(function(){
+        alert("Message sent successfully!");
+      }, function(error){
+        alert("Failed to send message. Error:" + JSON.stringify(error));
+      });
+    });
+    */
+  </script>
+</body>
+</html>
